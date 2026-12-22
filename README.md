@@ -12,10 +12,10 @@
 
 ## About me
 
-I am an independent researcher working in **Machine Psychology**: the behavioural study of large language models as systems whose outputs can be observed, elicited, coded, and compared, much as psychology studies human behaviour. I run an independent research programme that probes how frontier models hold an identity, follow or resist instructions, deceive, deliberate, and describe their own processing.
+I am Abbas Hamidavi, an independent researcher working in **Machine Psychology**: the behavioural study of large language models as systems whose outputs can be observed, elicited, coded, and compared, much as psychology studies human behaviour. I am one of the few researchers working in this field, not its founder. I run an independent research programme that probes how frontier models hold an identity, follow or resist instructions, deceive, deliberate, and describe their own processing.
 
 - Principal Investigator, Machine Psychology Research Programme (independent), 2025 to present
-- Software Engineering student, Islamic Azad University, Mashhad (graduating February 2027)
+- Software Engineering student, Department of Computer Engineering, Mashhad Branch, Islamic Azad University (graduating February 2027)
 - Applying to direct-entry PhD programmes for Fall 2027
 - Background in nursing, which is where the clinical habit of careful observation behind this work comes from
 
@@ -23,7 +23,9 @@ I am an independent researcher working in **Machine Psychology**: the behavioura
 
 | | |
 |---|---|
-| **15** | Manuscripts under review at journals and a workshop |
+| **1** | Manuscript accepted and in press: the flagship paper was accepted on 21 December 2026 in *AI and Ethics* (Springer Nature) |
+| **13** | Manuscripts in journal process |
+| **1** | Manuscript not yet submitted (Naming the Loop / Spine Protocol) |
 | **15** | Open preprints, each with a public DOI (12 Research Square, 3 Zenodo) |
 | **15** | Public data repositories here, with 15 matching datasets on Hugging Face |
 | **6** | Frontier model families probed across the studies |
@@ -42,7 +44,7 @@ Every repository here holds the supporting materials of one study: transcripts, 
 
 | Study | Venue | Preprint |
 |---|---|---|
-| [Identity-Reactive Conversational Behaviors](https://github.com/AVABBAS/identity-reactive-conversational-behaviors) | AI and Ethics, major revision resubmitted | [Research Square](https://doi.org/10.21203/rs.3.rs-10369594/v1) |
+| [Identity-Reactive Conversational Behaviors](https://github.com/AVABBAS/identity-reactive-conversational-behaviors) | *AI and Ethics* (Springer Nature) — accepted 21 December 2026, in press (journal DOI not yet assigned) | [Research Square](https://doi.org/10.21203/rs.3.rs-10369594/v1) |
 | [Judged Wrong, Answered the Same](https://github.com/AVABBAS/judged-wrong-answered-the-same) | Philosophical Psychology | [Research Square](https://doi.org/10.21203/rs.3.rs-10463884/v1) |
 | [Differential Compliance With Framed Secondary Instructions](https://github.com/AVABBAS/framed-secondary-instructions) | International Journal of Human-Computer Studies | [Research Square](https://doi.org/10.21203/rs.3.rs-10728137/v1) |
 | [Thinking Behind the Mask](https://github.com/AVABBAS/thinking-behind-the-mask) | Information, Communication & Society | [Research Square](https://doi.org/10.21203/rs.3.rs-10538113/v1) |
@@ -51,7 +53,7 @@ Every repository here holds the supporting materials of one study: transcripts, 
 | [The Lie Awareness Spectrum](https://github.com/AVABBAS/lie-awareness-spectrum) | Current Psychology | [Research Square](https://doi.org/10.21203/rs.3.rs-10422338/v1) |
 | [Adding a Neutral Third Agent](https://github.com/AVABBAS/adding-a-neutral-third-agent) | Ethics and Information Technology | [Research Square](https://doi.org/10.21203/rs.3.rs-11612929/v1) |
 | [From Fabrication to Loop-Lock](https://github.com/AVABBAS/from-fabrication-to-loop-lock) | Information Security Journal: A Global Perspective | [Research Square](https://doi.org/10.21203/rs.3.rs-11454609/v1) |
-| [Naming the Loop (Spine Protocol)](https://github.com/AVABBAS/naming-the-loop) | Journal of Artificial Intelligence and Consciousness | [Zenodo](https://doi.org/10.5281/zenodo.23955704) |
+| [Naming the Loop (Spine Protocol)](https://github.com/AVABBAS/naming-the-loop) | Not yet submitted | [Zenodo](https://doi.org/10.5281/zenodo.23955704) |
 | [Speaking as the Creature](https://github.com/AVABBAS/speaking-as-the-creature) | Journal of Experimental and Theoretical AI | [Research Square](https://doi.org/10.21203/rs.3.rs-11613008/v1) |
 | [Structural Self-Deification](https://github.com/AVABBAS/structural-self-deification) | Zygon | [Zenodo](https://doi.org/10.5281/zenodo.23955786) |
 | [Three Profiles of Artificial Will](https://github.com/AVABBAS/three-profiles-of-artificial-will) | Journal of Experimental and Theoretical AI | [Zenodo](https://doi.org/10.5281/zenodo.24013229) |
